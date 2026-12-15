@@ -4,3 +4,4 @@
 /tests export-ignore
 /.gitattributes export-ignore
 /.gitignore export-ignore
+/thumbnail.webp export-ignore
