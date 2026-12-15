@@ -1,0 +1,9 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-12-15
+  Major Features:
+    - Pumpjacks can be built anywhere on land. Off an oil field they pump groundwater: 100 water
+      per second, raised by speed modules and mining productivity like any pumpjack.
+  Features:
+    - Groundwater is found on Nauvis and Gleba. Elsewhere a pumpjack off an oil field does nothing.
+    - Startup settings for the water per second and for which planets have groundwater.

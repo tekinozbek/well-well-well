@@ -1,0 +1,9 @@
+{
+  "name": "well-well-well-test",
+  "version": "0.0.1",
+  "title": "Well, Well, Well test harness",
+  "author": "Tekin Ozbek",
+  "description": "Builds pumpjacks on and off oil and checks what they pump. Not for play.",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1", "well-well-well"]
+}
